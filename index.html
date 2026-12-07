@@ -44,6 +44,21 @@ section{padding:76px 0}.section-head{display:flex;justify-content:space-between;
 @media(max-width:950px){.artificial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.artificial-grid{grid-template-columns:1fr;gap:20px}.artificial-info{padding:18px}header .navlinks{gap:4px 16px}header .navlinks a{font-size:11px}.artificial-photo{padding:10px}}
 @media(prefers-reduced-motion:reduce){.artificial-card{transition:none}.artificial-card:hover{transform:none}}
+
+#products{scroll-margin-top:130px}
+.premium-tile{display:flex;flex-direction:column;min-width:0;border-color:#5e4c30;background:#111110}
+.premium-tile .product-photo{height:auto;aspect-ratio:3/2;padding:0;background:#161512}
+.premium-tile .product-info{display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.premium-tile .product-meta{letter-spacing:1px}
+.premium-tile h3{margin:9px 0;color:var(--white)}
+.tile-size{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid #b99b59;background:#211a0f;color:#f5d78c;font-size:clamp(14px,1.7vw,18px);font-weight:850;line-height:1.2;white-space:nowrap}
+.tile-size span{font-size:10px;letter-spacing:1.2px}
+.premium-tile .price{margin:12px 0;color:var(--white);font-size:15px}
+.premium-tile .product-actions{width:100%;margin-top:auto}
+.premium-tile .small-btn{min-height:44px;text-align:center}
+.premium-tile a:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+@media(max-width:520px){.premium-tile{grid-column:1/-1}.premium-tile .product-info{padding:16px}.premium-tile h3,.tile-size{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.premium-tile{transition:none}.premium-tile:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -52,7 +67,7 @@ section{padding:76px 0}.section-head{display:flex;justify-content:space-between;
 <section class="hero" id="home"><div class="wrap hero-inner"><div class="eyebrow">Marble · Granite · Tiles · Basti, U.P.</div><h1>Make Every Space<br><span>Remarkable.</span></h1><p>Explore elegant tile designs and inspiring room installations, carefully selected for homes, kitchens, bathrooms and commercial spaces.</p><div class="hero-actions"><a class="btn" href="#products">EXPLORE TILE DESIGNS ↘</a><a class="btn secondary" href="#gallery">VIEW PROJECT GALLERY</a></div><div class="trust"><span><b>✓</b> Quality Designs</span><span><b>✓</b> Friendly Guidance</span><span><b>✓</b> Local Service in Basti</span></div></div></section>
 <section id="products"><div class="wrap"><div class="section-head"><div><div class="kicker">Explore our collection</div><h2>Tile Item List</h2></div><p>Search by design number and browse the single-tile product photos. Every listed design shows the requested price range.</p></div><div class="controls"><input id="search" type="search" placeholder="Search design number (e.g. 2645)" aria-label="Search design number"><select id="category" aria-label="Filter category"><option value="all">All Categories</option><option value="Tiles">Tiles</option></select></div><div style="margin:0 0 24px"><a class="btn secondary" href="premium-tiles.pdf" target="_blank" rel="noopener">VIEW / DOWNLOAD 4-DESIGN PDF CATALOGUE ↗</a></div><div id="productsGrid" class="products"></div><p id="emptyState" style="display:none;color:#aaa;padding:20px 0">No designs match your search.</p></div></section>
 <section id="marble"><div class="wrap"><div class="section-head"><div><div class="kicker">Natural stone collection</div><h2>Marble Options</h2></div><p>Explore marble options for flooring, stairs, kitchens and interiors. Contact us to check available colours, sizes and rates.</p></div><div class="materials-grid"><article class="material-card"><div class="kicker">Premium surfaces</div><h3>Marble</h3><p>Choose from available marble shades and patterns for your home or commercial project.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=Hello%20Chaudhary%20Marble%2C%20I%20want%20to%20see%20available%20marble%20options%20and%20rates.">ENQUIRE ABOUT MARBLE ↗</a></article><article class="material-card" id="granite"><div class="kicker">Durable stone collection</div><h3>Granite</h3><p>Browse our granite models below for kitchen counters, stairs, platforms and other uses. All models show a rate range of ₹50–₹250.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=Hello%20Chaudhary%20Marble%2C%20I%20want%20to%20see%20available%20granite%20options%20and%20rates.">ENQUIRE ABOUT GRANITE ↗</a></article></div>
-<div class="section-head" style="margin-top:48px" id="graniteCollectionHeading"><div><div class="kicker">Granite model collection</div><h2>Granite Models</h2></div><p>Browse the granite models supplied by Chaudhary Marble. All models display the requested rate range of ₹50–₹250; please confirm the final rate and availability with the store.</p></div>
+<div class="section-head" style="margin-top:48px" id="graniteCollectionHeading"><div><div class="kicker">Granite model collection</div><h2>Granite Models</h2></div><p>Browse the granite models supplied by Chaudhary Marble. See each design for its price range and confirm the final rate and availability with the store.</p></div>
 <div class="granite-models" id="graniteModelsGrid"></div>
 </div></section>
 <section id="artificial" aria-labelledby="artificialHeading"><div class="wrap"><div class="section-head"><div><div class="kicker">Distinctive surfaces</div><h2 id="artificialHeading">ARTIFICIAL</h2></div><p>Explore six Artificial designs for your next space. View each design below and contact our store for details and availability.</p></div><div class="artificial-grid"><article class="artificial-card"><div class="artificial-photo"><img src="assets/artificial-design-01.jpg" alt="Artificial design 01 from the Chaudhary Marble collection" loading="lazy" decoding="async"></div><div class="artificial-info"><div class="product-meta">Artificial Collection · 01</div><h3>Artificial Design 01</h3><p class="artificial-price">₹50–₹200 per Square Feet<span>Confirm availability and final rate with the store.</span></p><a class="small-btn gold" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=Hello%20Chaudhary%20Marble%2C%20please%20share%20price%20and%20availability%20for%20Artificial%20Design%2001.">Enquire on WhatsApp ↗</a></div></article>
@@ -68,6 +83,13 @@ section{padding:76px 0}.section-head{display:flex;justify-content:space-between;
 <footer><div class="wrap footer-row"><span>© <span id="year"></span> Chaudhary Marble. All rights reserved.</span><span>Premium Marble · Granite · Tiles</span></div></footer>
 <a class="floating-wa" target="_blank" rel="noopener" href="https://wa.me/919236029576">WhatsApp ↗</a>
 <script>
+const premiumTiles = [
+ {code:'LF01',name:'Silver Grey',image:'images/tile-lf01-silver-grey.jpg',width:1536},
+ {code:'LF02',name:'Gold Vein',image:'images/tile-lf02-gold-vein.jpg',width:1536},
+ {code:'LF03',name:'Bold Vein',image:'images/tile-lf03-bold-vein.jpg',width:1600},
+ {code:'LF04',name:'Pearl White',image:'images/tile-lf04-pearl-white.jpg',width:1536},
+ {code:'LF05',name:'Soft Grey',image:'images/tile-lf05-soft-grey.jpg',width:1536}
+].map(tile=>({...tile,category:'Tiles',size:'5 FT × 2.5 FT',price:'₹1,400 – ₹1,800'}));
 const products = [{"code": "1224", "image": "images/tile-1224.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 1}, {"code": "1235", "image": "images/tile-1235.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 3}, {"code": "155", "image": "images/tile-155.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 5}, {"code": "1636", "image": "images/tile-1636.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 7}, {"code": "1802", "image": "images/tile-1802.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 9}, {"code": "1803", "image": "images/tile-1803.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 11}, {"code": "1813", "image": "images/tile-1813.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 13}, {"code": "2116", "image": "images/tile-2116.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 15}, {"code": "2637", "image": "images/tile-2637.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 17}, {"code": "2639", "image": "images/tile-2639.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 19}, {"code": "2640", "image": "images/tile-2640.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 21}, {"code": "2645", "image": "images/tile-2645.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 23}, {"code": "2649", "image": "images/tile-2649.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 25}, {"code": "2709", "image": "images/tile-2709.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 27}, {"code": "2710", "image": "images/tile-2710.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 29}, {"code": "321", "image": "images/tile-321.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 31}, {"code": "5041", "image": "images/tile-5041.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 33}, {"code": "5050", "image": "images/tile-5050.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 35}, {"code": "5052", "image": "images/tile-5052.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 37}, {"code": "5055", "image": "images/tile-5055.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 39}, {"code": "5058", "image": "images/tile-5058.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 41}, {"code": "5067", "image": "images/tile-5067.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 43}, {"code": "71024", "image": "images/tile-71024.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 45}, {"code": "71025", "image": "images/tile-71025.jpg", "category": "Tiles", "price": "₹500–₹1,500", "page": 46}, {"code": "ENDLESS CALCATTA BORGHINI", "image": "assets/endless-calcatta-borghini.jpg", "category": "Tiles", "price": "₹1,000–₹1,400", "page": null}, {"code": "ENDLESS STATUARIO MIRAGE", "image": "assets/endless-statuario-mirage.jpg", "category": "Tiles", "price": "₹1,000–₹1,400", "page": null}, {"code": "ENDLESS AUTHENTIC BIANCO", "image": "assets/endless-authentic-bianco.jpg", "category": "Tiles", "price": "₹1,000–₹1,400", "page": null}, {"code": "ENDLESS STATUARIO STREAK", "image": "assets/endless-statuario-streak.jpg", "category": "Tiles", "price": "₹1,000–₹1,400", "page": null}];
 const gallery = [{"code": "1224", "image": "images/gallery-1224-2.jpg"}, {"code": "1235", "image": "images/gallery-1235-4.jpg"}, {"code": "155", "image": "images/gallery-155-6.jpg"}, {"code": "1636", "image": "images/gallery-1636-8.jpg"}, {"code": "1802", "image": "images/gallery-1802-10.jpg"}, {"code": "1803", "image": "images/gallery-1803-12.jpg"}, {"code": "1813", "image": "images/gallery-1813-14.jpg"}, {"code": "2116", "image": "images/gallery-2116-16.jpg"}, {"code": "2637", "image": "images/gallery-2637-18.jpg"}, {"code": "2639", "image": "images/gallery-2639-20.jpg"}, {"code": "2640", "image": "images/gallery-2640-22.jpg"}, {"code": "2645", "image": "images/gallery-2645-24.jpg"}, {"code": "2649", "image": "images/gallery-2649-26.jpg"}, {"code": "2709", "image": "images/gallery-2709-28.jpg"}, {"code": "2710", "image": "images/gallery-2710-30.jpg"}, {"code": "321", "image": "images/gallery-321-32.jpg"}, {"code": "5041", "image": "images/gallery-5041-34.jpg"}, {"code": "5050", "image": "images/gallery-5050-36.jpg"}, {"code": "5052", "image": "images/gallery-5052-38.jpg"}, {"code": "5055", "image": "images/gallery-5055-40.jpg"}, {"code": "5058", "image": "images/gallery-5058-42.jpg"}, {"code": "5067", "image": "images/gallery-5067-44.jpg"}, {"code": "71025", "image": "images/gallery-71025-47.jpg"}];
 const graniteModels = [
@@ -79,21 +101,50 @@ const graniteModels = [
  { "name": "Granite Model 6", "image": "images/granite-model-06.png" },
  { "name": "Granite Model 7", "image": "images/granite-model-07.png" },
  { "name": "Granite Model 8", "image": "images/granite-model-08.png" },
- { "name": "Granite Model 9", "image": "images/granite-model-09.png" }
+ { "name": "Granite Model 9", "image": "images/granite-model-09.png" },
+ ...[
+  {name:'Granite Model 10 – Red Wave',image:'images/granite-model-10.jpg'},
+  {name:'Granite Model 11 – Silver Speckle',image:'images/granite-model-11.jpg'},
+  {name:'Granite Model 12 – Black Speckle',image:'images/granite-model-12.jpg'},
+  {name:'Granite Model 13 – Copper Swirl',image:'images/granite-model-13.jpg'}
+ ].map(model=>({...model,price:'₹50 – ₹100 / SQ. FT.',responsive:true}))
 ];
 const graniteGrid = document.getElementById('graniteModelsGrid');
 function renderGraniteModels(){
- graniteGrid.innerHTML=graniteModels.map((g,i)=>`<article class="granite-model-card"><div class="granite-model-photo"><img loading="lazy" src="${g.image}" alt="${g.name}"></div><div class="granite-model-info"><div class="product-meta">Granite Collection</div><h3>${g.name}</h3><div class="granite-model-price">₹50–₹250</div><a class="small-btn gold" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=${encodeURIComponent('Hello Chaudhary Marble, please share price and availability for '+g.name+'.')}">Enquire on WhatsApp</a></div></article>`).join('');
+ graniteGrid.innerHTML=graniteModels.map(model=>{
+  const thumbnail=`/.netlify/images?url=${encodeURIComponent('/'+model.image)}&amp;q=90&amp;w=`;
+  const responsiveImage=model.responsive?` decoding="async" srcset="${thumbnail}400 400w, ${thumbnail}800 800w, ${model.image} 1536w" sizes="(max-width:650px) 46vw, (max-width:950px) 31vw, (max-width:1304px) 23vw, 288px"`:'';
+  const enquiry=model.responsive?'WhatsApp Enquiry':'Enquire on WhatsApp';
+  return `<article class="granite-model-card"><div class="granite-model-photo"><img loading="lazy" src="${model.image}" alt="${model.name}"${responsiveImage}></div><div class="granite-model-info"><div class="product-meta">Granite Collection</div><h3>${model.name}</h3><div class="granite-model-price">${model.price??'₹50–₹250'}</div><a class="small-btn gold" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=${encodeURIComponent('Hello Chaudhary Marble, please share price and availability for '+model.name+'.')}">${enquiry}</a></div></article>`;
+ }).join('');
 }
 const grid = document.getElementById('productsGrid');
 const galleryGrid = document.getElementById('galleryGrid');
 const search = document.getElementById('search');
 const category = document.getElementById('category');
+function renderPremiumTile(tile){
+ const imageUrl=`/.netlify/images?url=${encodeURIComponent('/'+tile.image)}&amp;q=88&amp;w=`;
+ const message=encodeURIComponent(`Hello Chaudhary Marble, please share price and availability for ${tile.name} (design ${tile.code}), size ${tile.size}.`);
+ return `<article class="product premium-tile">
+  <a class="product-photo" href="${tile.image}" target="_blank" rel="noopener" aria-label="View full-size photo of ${tile.name}">
+   <img loading="lazy" decoding="async" src="${tile.image}" srcset="${imageUrl}400 400w, ${imageUrl}800 800w, ${tile.image} ${tile.width}w" sizes="(max-width:520px) 92vw, (max-width:650px) 46vw, (max-width:950px) 31vw, (max-width:1304px) 23vw, 288px" alt="${tile.name} large format tile, design ${tile.code}">
+  </a>
+  <div class="product-info">
+   <div class="product-meta">Premium Large Format Tiles · ${tile.code}</div>
+   <h3>${tile.name}</h3>
+   <div class="tile-size"><span>SIZE:</span> ${tile.size}</div>
+   <div class="price">${tile.price}</div>
+   <div class="product-actions"><a class="small-btn gold" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=${message}" aria-label="WhatsApp enquiry for ${tile.name}">WhatsApp Enquiry</a></div>
+  </div>
+ </article>`;
+}
 function renderProducts(){
  const q=search.value.trim().toLowerCase(), cat=category.value;
- const filtered=products.filter(p=>(p.code.toLowerCase().includes(q)||('design '+p.code).includes(q))&&(cat==='all'||p.category===cat));
- grid.innerHTML=filtered.map(p=>`<article class="product"><div class="product-photo"><img loading="lazy" src="${p.image}" alt="Single tile design ${p.code}"></div><div class="product-info"><div class="product-meta">Tile Design</div><h3>Design ${p.code}</h3><div class="price">₹500–₹1,500</div><div class="product-actions"><a class="small-btn gold" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=${encodeURIComponent('Hello Chaudhary Marble, please share price and availability for tile design '+p.code+'.')}">Enquire on WhatsApp</a></div></div></article>`).join('');
- document.getElementById('emptyState').style.display=filtered.length?'none':'block';
+ const matches=p=>(p.code.toLowerCase().includes(q)||('design '+p.code).includes(q)||p.name?.toLowerCase().includes(q))&&(cat==='all'||p.category===cat);
+ const featured=premiumTiles.filter(matches);
+ const filtered=products.filter(matches);
+ grid.innerHTML=featured.map(renderPremiumTile).join('')+filtered.map(p=>`<article class="product"><div class="product-photo"><img loading="lazy" src="${p.image}" alt="Single tile design ${p.code}"></div><div class="product-info"><div class="product-meta">Tile Design</div><h3>Design ${p.code}</h3><div class="price">₹500–₹1,500</div><div class="product-actions"><a class="small-btn gold" target="_blank" rel="noopener" href="https://wa.me/919236029576?text=${encodeURIComponent('Hello Chaudhary Marble, please share price and availability for tile design '+p.code+'.')}">Enquire on WhatsApp</a></div></div></article>`).join('');
+ document.getElementById('emptyState').style.display=featured.length||filtered.length?'none':'block';
 }
 function renderGallery(){
  galleryGrid.innerHTML=gallery.map(g=>`<article class="gallery-card"><img loading="lazy" src="${g.image}" alt="Tile design ${g.code} installed in an interior"><div class="gallery-label"><strong>Installed Design ${g.code}</strong><span>PROJECT GALLERY</span></div></article>`).join('');
